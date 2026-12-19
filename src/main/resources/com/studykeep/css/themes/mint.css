@@ -1,0 +1,12 @@
+/* mint theme - colours and heading font only. Layout lives in app.css. */
+.root {
+    -bg: #EFFAF5; -surface: #DFF5EC; -card: #FFFFFF; -border: #C8E8DA;
+    -text: #1D3B31; -muted: #4E7064;
+    -accent: #1F7A5A; -accent-soft: #CBEEDD; -on-accent: #ffffff;
+    -button: #1F7A5A; -on-button: #ffffff;
+    -warn: #8A5200; -chip: #FFF1D0;
+    -online: #1B7F3B; -offline: #A8501A;
+    -danger: #B3261E; -danger-soft: #FDE3E1;
+    -banner-bg: #FFEFC8; -banner-text: #5C3B00;
+}
+.logo, .heading, .note-title { -fx-font-family: "Quicksand", "Segoe UI", sans-serif; }

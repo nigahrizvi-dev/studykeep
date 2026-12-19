@@ -1,0 +1,14 @@
+target/
+dist/
+bin/
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Supabase settings (contains project URL and key)
+src/main/resources/supabase.properties

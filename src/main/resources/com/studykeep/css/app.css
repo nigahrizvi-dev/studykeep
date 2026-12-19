@@ -1,0 +1,109 @@
+/* Layout and shapes. Every colour comes from the active theme file (themes/lavender.css, themes/midnight.css, ...). */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: -bg;
+    -fx-focus-color: -accent;
+    -fx-faint-focus-color: transparent;
+}
+.label { -fx-text-fill: -text; }
+.muted { -fx-text-fill: -muted; -fx-font-size: 11px; }
+.logo { -fx-font-size: 19px; -fx-font-weight: bold; }
+.heading { -fx-font-size: 22px; -fx-font-weight: bold; }
+.online { -fx-text-fill: -online; }
+.offline { -fx-text-fill: -offline; }
+.status-pill { -fx-background-color: -card; -fx-border-color: -border; -fx-background-radius: 20; -fx-border-radius: 20; -fx-padding: 5 12; }
+
+.topbar { -fx-background-color: -surface; -fx-padding: 12 20; -fx-border-color: -border; -fx-border-width: 0 0 1 0; }
+.sidebar { -fx-background-color: -surface; -fx-padding: 16 12; -fx-border-color: -border; -fx-border-width: 0 1 0 0; }
+
+.side-item {
+    -fx-background-color: transparent; -fx-text-fill: -text; -fx-alignment: CENTER_LEFT;
+    -fx-background-radius: 10; -fx-padding: 10 14; -fx-cursor: hand;
+}
+.side-item:hover { -fx-background-color: -accent-soft; }
+.side-item.selected { -fx-background-color: -accent-soft; -fx-font-weight: bold; }
+.side-item.drop-hover { -fx-border-color: -accent; -fx-border-width: 2; -fx-border-radius: 10; }
+
+.banner { -fx-background-color: -banner-bg; -fx-padding: 12 20; }
+.banner .label { -fx-text-fill: -banner-text; }
+.banner.overdue { -fx-background-color: #c62828; }
+.banner.overdue .label { -fx-text-fill: white; }
+
+.composer { -fx-background-color: -card; -fx-background-radius: 16; -fx-border-color: -border; -fx-border-radius: 16; -fx-padding: 16; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.10), 12, 0, 0, 2); }
+.text-field, .text-area {
+    -fx-control-inner-background: -bg; -fx-text-fill: -text; -fx-text-inner-color: -text;
+    -fx-prompt-text-fill: -muted; -fx-background-color: -bg; -fx-highlight-fill: -accent;
+    -fx-border-color: -border; -fx-border-radius: 10; -fx-background-radius: 10;
+}
+.text-field { -fx-padding: 9 12; }
+.text-area .content { -fx-background-color: -bg; -fx-background-radius: 10; }
+.text-field:focused, .text-area:focused { -fx-border-color: -accent; }
+
+.note-card { -fx-background-color: -card; -fx-background-radius: 16; -fx-border-color: -border; -fx-border-radius: 16; -fx-padding: 16; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.10), 12, 0, 0, 2); }
+.note-card:hover { -fx-border-color: -accent; }
+.note-title { -fx-font-weight: bold; -fx-font-size: 15px; }
+.suggest { -fx-text-fill: -accent; }
+.due-chip { -fx-background-color: -chip; -fx-text-fill: -warn; -fx-background-radius: 20; -fx-padding: 4 10; -fx-font-size: 11px; -fx-font-weight: bold; }
+.due-chip.late { -fx-background-color: -danger-soft; -fx-text-fill: -danger; }
+.tag { -fx-text-fill: -muted; -fx-font-size: 11px; }
+
+.button { -fx-background-color: -accent-soft; -fx-text-fill: -text; -fx-background-radius: 8; -fx-padding: 7 14; -fx-cursor: hand; }
+.button:hover { -fx-background-color: derive(-accent-soft, -6%); }
+.button.side-item { -fx-background-color: transparent; -fx-padding: 10 14; }
+.button.side-item:hover { -fx-background-color: -accent-soft; }
+.button.side-item.selected { -fx-background-color: -accent-soft; }
+.button.primary, .button.primary-small { -fx-background-color: -button; -fx-text-fill: -on-button; -fx-font-weight: bold; }
+.button.primary:hover, .button.primary-small:hover { -fx-background-color: derive(-button, -10%); }
+.button.swatch { -fx-background-radius: 12; -fx-border-radius: 12; -fx-border-color: -border; -fx-border-width: 1.5; -fx-padding: 0; }
+.button.swatch:hover { -fx-border-color: -muted; }
+.button.swatch.current { -fx-border-color: -text; -fx-border-width: 3; }
+.button.icon-btn { -fx-background-color: transparent; -fx-padding: 4 8; }
+.button.icon-btn:hover { -fx-background-color: -accent-soft; }
+
+.scroll-pane { -fx-background-color: transparent; }
+.scroll-pane > .viewport { -fx-background-color: transparent; }
+.scroll-pane .corner { -fx-background-color: transparent; }
+.scroll-bar { -fx-background-color: transparent; }
+.scroll-bar .thumb { -fx-background-color: -border; -fx-background-radius: 8; }
+.scroll-bar .increment-button, .scroll-bar .decrement-button { -fx-padding: 0; -fx-background-color: transparent; }
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow { -fx-shape: " "; -fx-padding: 0; }
+
+.combo-box { -fx-background-color: -card; -fx-border-color: -border; -fx-background-radius: 10; -fx-border-radius: 10; }
+.combo-box .arrow { -fx-background-color: -muted; }
+.combo-box .list-cell { -fx-text-fill: -text; -fx-background-color: transparent; }
+.combo-box-popup .list-view { -fx-background-color: -card; -fx-border-color: -border; }
+.combo-box-popup .list-cell { -fx-text-fill: -text; -fx-background-color: -card; }
+.combo-box-popup .list-cell:hover { -fx-background-color: -accent-soft; }
+
+.tooltip { -fx-background-color: -card; -fx-text-fill: -text; -fx-border-color: -border; }
+.context-menu { -fx-background-color: -card; -fx-border-color: -border; }
+.context-menu .menu-item .label { -fx-text-fill: -text; }
+.context-menu .menu-item:focused { -fx-background-color: -accent-soft; }
+
+.dialog-pane { -fx-background-color: -surface; }
+.dialog-pane > .header-panel { -fx-background-color: -card; }
+.dialog-pane > .button-bar > .container { -fx-background-color: -surface; }
+
+/* ---------- Supabase version: screens that used to be pop-up dialogs ---------- */
+.auth-page { -fx-background-color: -bg; -fx-padding: 24; }
+.auth-card {
+    -fx-background-color: -card; -fx-background-radius: 16; -fx-border-color: -border; -fx-border-radius: 16;
+    -fx-padding: 28 32; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.10), 12, 0, 0, 2);
+}
+.form-error { -fx-text-fill: -danger; }
+.hyperlink { -fx-text-fill: -accent; -fx-border-color: transparent; -fx-padding: 0; }
+.hyperlink:visited { -fx-text-fill: -accent; }
+.check-box { -fx-text-fill: -text; }
+.check-box .box { -fx-background-color: -bg; -fx-border-color: -border; -fx-border-radius: 4; -fx-background-radius: 4; }
+.check-box:selected .mark { -fx-background-color: -accent; }
+
+/* toast (bottom of the window) and the "Please wait" overlay */
+.toast {
+    -fx-background-color: -text; -fx-text-fill: -bg; -fx-background-radius: 20;
+    -fx-padding: 9 18; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0, 0, 2);
+}
+.loading-overlay { -fx-background-color: rgba(0,0,0,0.25); }
+.loading-box { -fx-background-color: -card; -fx-background-radius: 16; -fx-padding: 20; -fx-border-color: -border; -fx-border-radius: 16; }
+.progress-indicator { -fx-progress-color: -accent; }
+.loading-text { -fx-text-fill: -text; }

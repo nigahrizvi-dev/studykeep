@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.studykeep.ui.controller.LoginController" styleClass="auth-page">
+    <VBox fx:id="card" styleClass="auth-card" spacing="10" maxWidth="400" maxHeight="-Infinity">
+        <Label text="📒 StudyKeep" styleClass="logo"/>
+        <Label text="Sign in to your notes" styleClass="heading"/>
+        <Label text="Your notes, checklists and deadlines on every computer." styleClass="muted" wrapText="true"/>
+
+        <TextField fx:id="emailField" promptText="Email" onAction="#handleSignIn">
+            <VBox.margin><Insets top="8"/></VBox.margin>
+        </TextField>
+        <PasswordField fx:id="passwordField" promptText="Password" onAction="#handleSignIn"/>
+        <Hyperlink text="Forgot password?" onAction="#handleForgot"/>
+        <Label fx:id="errorLabel" styleClass="form-error" wrapText="true"/>
+
+        <Button text="Sign in" styleClass="primary" maxWidth="Infinity" defaultButton="true" onAction="#handleSignIn"/>
+        <HBox alignment="CENTER" spacing="4">
+            <Label text="New here?" styleClass="muted"/>
+            <Hyperlink text="Create an account" onAction="#handleRegister"/>
+        </HBox>
+    </VBox>
+</StackPane>

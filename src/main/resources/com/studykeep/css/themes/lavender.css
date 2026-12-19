@@ -1,0 +1,12 @@
+/* lavender theme - colours and heading font only. Layout lives in app.css. */
+.root {
+    -bg: #F6F2FF; -surface: #EDE6FB; -card: #FFFFFF; -border: #DDD3F2;
+    -text: #2E2347; -muted: #6A5E86;
+    -accent: #6D4FC2; -accent-soft: #E2D8F7; -on-accent: #ffffff;
+    -button: #6D4FC2; -on-button: #ffffff;
+    -warn: #8A5200; -chip: #FFEFD0;
+    -online: #1B7F3B; -offline: #A8501A;
+    -danger: #B3261E; -danger-soft: #FDE3E1;
+    -banner-bg: #FFE9C7; -banner-text: #5C3B00;
+}
+.logo, .heading, .note-title { -fx-font-family: "Nunito", "Segoe UI", sans-serif; }

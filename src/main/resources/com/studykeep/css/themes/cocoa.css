@@ -1,0 +1,12 @@
+/* cocoa theme - colours and heading font only. Layout lives in app.css. */
+.root {
+    -bg: #1C1714; -surface: #15110F; -card: #271F1A; -border: #3F332B;
+    -text: #F2E8DF; -muted: #BBA898;
+    -accent: #E0A87A; -accent-soft: #382D26; -on-accent: #ffffff;
+    -button: #A9531F; -on-button: #ffffff;
+    -warn: #F5C451; -chip: #35301F;
+    -online: #66BB6A; -offline: #FFB070;
+    -danger: #FF8A80; -danger-soft: #4A2325;
+    -banner-bg: #35301F; -banner-text: #FDE6A8;
+}
+.logo, .heading, .note-title { -fx-font-family: "Fraunces", "Segoe UI", sans-serif; }

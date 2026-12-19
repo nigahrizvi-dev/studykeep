@@ -1,0 +1,12 @@
+/* teal theme - colours and heading font only. Layout lives in app.css. */
+.root {
+    -bg: #0F1B1E; -surface: #0A1416; -card: #172A2E; -border: #26434A;
+    -text: #E3F2F2; -muted: #94B3B6;
+    -accent: #5FD3C4; -accent-soft: #213B40; -on-accent: #ffffff;
+    -button: #0F766E; -on-button: #ffffff;
+    -warn: #F5C451; -chip: #35301F;
+    -online: #66BB6A; -offline: #FFB070;
+    -danger: #FF8A80; -danger-soft: #4A2325;
+    -banner-bg: #35301F; -banner-text: #FDE6A8;
+}
+.logo, .heading, .note-title { -fx-font-family: "Space Grotesk", "Segoe UI", sans-serif; }

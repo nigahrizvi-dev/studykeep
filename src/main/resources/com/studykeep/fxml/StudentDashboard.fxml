@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!-- The notes screen. Cards, sidebar entries and theme circles are made in the controller,
+     because they change with the notes. -->
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.studykeep.ui.controller.StudentDashboardController">
+    <top>
+        <VBox>
+            <HBox styleClass="topbar" spacing="12" alignment="CENTER_LEFT">
+                <Label text="📒 StudyKeep" styleClass="logo"/>
+                <TextField fx:id="searchField" promptText="Search notes" prefWidth="320"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="accountLabel" styleClass="muted"/>
+                <Label fx:id="statusLabel" text="Starting…" styleClass="status-pill"/>
+                <HBox fx:id="themePicker" spacing="6" alignment="CENTER"/>
+                <Button fx:id="modeToggle" text="🌙" onAction="#handleModeToggle">
+                    <tooltip><Tooltip text="Switch between light and dark"/></tooltip>
+                </Button>
+                <Button text="⏻ Log out" onAction="#handleLogout">
+                    <tooltip><Tooltip text="Sign out of this account"/></tooltip>
+                </Button>
+            </HBox>
+            <HBox fx:id="banner" styleClass="banner" spacing="12" alignment="CENTER_LEFT" visible="false" managed="false">
+                <Label fx:id="bannerText" wrapText="true"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="View urgent" onAction="#handleViewUrgent"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <left>
+        <VBox fx:id="sidebar" styleClass="sidebar" spacing="4" prefWidth="230" minWidth="230"/>
+    </left>
+
+    <center>
+        <VBox spacing="14">
+            <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+            <Label fx:id="heading" styleClass="heading"/>
+            <VBox fx:id="composer" styleClass="composer" spacing="6" maxWidth="560" minHeight="-Infinity">
+                <TextField fx:id="titleField" promptText="Title"/>
+                <TextArea fx:id="bodyField" prefRowCount="3" wrapText="true"
+                          promptText="Take a note…   e.g. “Submit lab report by Friday 5pm”"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Button text="Add note" styleClass="primary" onAction="#handleAddNote"/>
+                    <CheckBox fx:id="checklistBox" text="Checklist">
+                        <tooltip><Tooltip text="Each line becomes a checklist item"/></tooltip>
+                    </CheckBox>
+                </HBox>
+            </VBox>
+            <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS">
+                <FlowPane fx:id="grid" hgap="14" vgap="14">
+                    <padding><Insets top="4" right="4" bottom="4" left="4"/></padding>
+                </FlowPane>
+            </ScrollPane>
+        </VBox>
+    </center>
+</BorderPane>

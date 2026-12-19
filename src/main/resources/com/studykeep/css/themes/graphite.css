@@ -1,0 +1,12 @@
+/* graphite theme - colours and heading font only. Layout lives in app.css. */
+.root {
+    -bg: #111418; -surface: #0C0F12; -card: #1A1F26; -border: #2B333E;
+    -text: #E6EAF0; -muted: #9AA6B5;
+    -accent: #7AA2F7; -accent-soft: #252C36; -on-accent: #ffffff;
+    -button: #3B6FD8; -on-button: #ffffff;
+    -warn: #F5C451; -chip: #35301F;
+    -online: #66BB6A; -offline: #FFB070;
+    -danger: #FF8A80; -danger-soft: #4A2325;
+    -banner-bg: #35301F; -banner-text: #FDE6A8;
+}
+.logo, .heading, .note-title { -fx-font-family: "Inter", "Segoe UI", sans-serif; }

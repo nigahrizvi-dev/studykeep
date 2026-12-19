@@ -1,0 +1,12 @@
+/* candy theme - colours and heading font only. Layout lives in app.css. */
+.root {
+    -bg: #FFF1F7; -surface: #FFE3EF; -card: #FFFFFF; -border: #F5D0E2;
+    -text: #40203A; -muted: #805472;
+    -accent: #C2185B; -accent-soft: #FAD0E3; -on-accent: #ffffff;
+    -button: #C2185B; -on-button: #ffffff;
+    -warn: #8A5200; -chip: #FFF0C8;
+    -online: #1B7F3B; -offline: #A8501A;
+    -danger: #B3261E; -danger-soft: #FDE3E1;
+    -banner-bg: #FFE9C7; -banner-text: #5C3B00;
+}
+.logo, .heading, .note-title { -fx-font-family: "Poppins", "Segoe UI", sans-serif; }

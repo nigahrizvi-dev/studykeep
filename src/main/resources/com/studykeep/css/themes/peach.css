@@ -1,0 +1,12 @@
+/* peach theme - colours and heading font only. Layout lives in app.css. */
+.root {
+    -bg: #FFF4EE; -surface: #FFE8DD; -card: #FFFFFF; -border: #F6D6C7;
+    -text: #4A2A22; -muted: #86584B;
+    -accent: #C2410C; -accent-soft: #FFD9C7; -on-accent: #ffffff;
+    -button: #C2410C; -on-button: #ffffff;
+    -warn: #8A5200; -chip: #FFF0C8;
+    -online: #1B7F3B; -offline: #A83A00;
+    -danger: #B3261E; -danger-soft: #FDE3E1;
+    -banner-bg: #FFE6B8; -banner-text: #5C3B00;
+}
+.logo, .heading, .note-title { -fx-font-family: "Fraunces", "Segoe UI", sans-serif; }
